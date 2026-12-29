@@ -103,7 +103,7 @@ section > h2 {
 
 .section-content {
     font-size: 14px;
-    text-align: justify;
+    text-align: left;
     line-height: 1.75;
     padding: 10px 0;
     overflow-wrap: break-word;
@@ -143,12 +143,27 @@ section > h2 {
     white-space: nowrap;
 }
 
+.company {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    gap: 2px 12px;
+}
+
+.role-heading {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    gap: 2px 12px;
+}
+
 .roles label {
-    display: inline-block;
+    position: relative;
+    display: block;
     text-align: left;
     cursor: pointer;
     border-radius: 7px;
-    padding-left: 2px;
+    padding-left: 1.5rem;
     max-width: 100%;
     overflow-wrap: break-word;
 }
@@ -159,19 +174,19 @@ section > h2 {
 
 .roles label::before {
     content: "";
-    display: inline-block;
+    position: absolute;
+    left: 0;
+    top: 0.6em;
     width: 0;
     height: 0;
     border-top: 5px solid transparent;
     border-bottom: 5px solid transparent;
     border-left: 5px solid currentColor;
-    vertical-align: middle;
-    margin-right: 0.7rem;
     transition: transform 0.15s ease;
 }
 
 .toggle-input:checked + label::before {
-    transform: rotate(90deg) translateX(-3px);
+    transform: rotate(90deg) translateX(-2px);
 }
 
 .toggle-input:focus-visible + label {
@@ -188,12 +203,8 @@ section > h2 {
 
 .toggle-input:checked + label + .expand {
     max-height: 100%;
-    padding: 0 5px;
+    padding: 4px 5px 0;
     color: #000;
-}
-
-.expand p {
-    margin-bottom: 8px;
 }
 
 .notable-work-points {
@@ -235,7 +246,6 @@ section > h2 {
     }
 
     .section-content {
-        text-align: left;
         line-height: 1.7;
     }
 
