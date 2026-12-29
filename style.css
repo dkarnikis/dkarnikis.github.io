@@ -35,6 +35,10 @@ a:hover {
     text-decoration: underline;
 }
 
+.nowrap {
+    white-space: nowrap;
+}
+
 /* top navigation */
 nav {
     z-index: 10;
