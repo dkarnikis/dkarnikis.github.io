@@ -5,17 +5,15 @@
 		<meta http-equiv="X-UA-Compatible" content="IE=edge">
 		<meta name="viewport" content="width=device-width, initial-scale=1.0">
 		<meta name="description" content="Dimitrios Karnikis - Senior embedded software developer specialized in Bluetooth wireless technology and system security.">
-		<link rel="stylesheet" href="./style.css?v=4">
+		<link rel="stylesheet" href="./style.css?v=5">
 		<link rel="preconnect" href="https://fonts.googleapis.com">
 		<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
-		<style>
-@import url("https://fonts.googleapis.com/css2?family=Roboto+Mono&display=swap");
-		</style>
+		<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Roboto+Mono&display=swap">
 		<title>Dimitrios Karnikis</title>
 	</head>
 	<body>
 		<!-- top navigation -->
-		<nav>
+		<nav aria-label="Links">
 			<ul>
 				<li>
 					<a href="mailto:dkarnikis@gmail.com"><img src="./svg/mail.svg" alt=""> <span>Mail</span></a>
@@ -35,128 +33,131 @@
 			</ul>
 		</nav>
 
-		<header>
-			<h1>Dimitrios Karnikis</h1>
-		</header>
+		<main>
+			<header>
+				<h1>Dimitrios Karnikis</h1>
+			</header>
 
-		<section>
-			<h2>About me</h2>
-			<div class="section-content">
-				<p>
-				Senior embedded software developer specialized in creating reliable solutions for embedded devices,
-				with a focus on Bluetooth wireless technology and system security. My background in both academic research
-				and industrial R&amp;D enables me to effectively bridge the gap between architectural design and hands-on
-				development. I am dedicated to enhancing the system operation, ensuring robustness, integrity and stability.
-				</p>
-			</div>
-		</section>
+			<section>
+				<h2>About me</h2>
+				<div class="section-content">
+					<p>
+						Senior embedded software developer specialized in creating reliable solutions for embedded devices,
+						with a focus on Bluetooth wireless technology and system security. My background in both academic
+						research and industrial R&amp;D enables me to effectively bridge the gap between architectural design
+						and hands-on development. I am dedicated to enhancing system operation, ensuring robustness, integrity
+						and stability.
+					</p>
+				</div>
+			</section>
 
-		<section>
-			<h2>Work Experience</h2>
-			<div class="section-content">
-				<ul>
-					<!-- Bang & Olufsen -->
-					<li>
-						<span class="company-line"><strong>Bang &amp; Olufsen A/S</strong> | Kongens Lyngby, Copenhagen | Oct 2022 - Ongoing</span>
-						<ul class="roles">
-							<li>
-								<input id="toggle-senior" class="toggle-input" type="checkbox">
-								<label for="toggle-senior">Senior Embedded Software Developer | Dec 2024 - Ongoing</label>
-								<div class="expand">
-									<p>Enhancing Production Processes and Firmware Development for Market-Ready Products</p>
-									<ul class="notable-work-points">
-										<li>Supporting production lines with production testing (PCBA and application).</li>
-										<li>Creating tools, processes, and documentation to improve production efficiency.</li>
-										<li>Developing Zephyr drivers and utilities.</li>
-										<li>Handling critical market issues on Bluetooth/BLE on bluez and CSR firmware.</li>
-									</ul>
-								</div>
-							</li>
-							<li>
-								<input id="toggle-embedded" class="toggle-input" type="checkbox">
-								<label for="toggle-embedded">Embedded Software Developer | Oct 2022 - Nov 2024</label>
-								<div class="expand">
-									<p>Innovations in Bluetooth Technology and Development Process Optimization</p>
-									<ul class="notable-work-points">
-										<li>Extensive experience with Bluetooth and BLE (Bluetooth Low Energy).</li>
-										<li>Development of a production-ready BLE protocol using Protobuf, GATT services, and D-Bus for device control.</li>
-										<li>Development of low-level drivers for Zephyr OS.</li>
-										<li>Creation of a standalone D-Bus service enabling remote SSH control and system recovery.</li>
-										<li>Development of CMake and shell scripts to enhance development efficiency and productivity.</li>
-										<li>Responsible for supporting the production line to ensure product quality and reliability.</li>
-									</ul>
-								</div>
-							</li>
-						</ul>
-					</li>
+			<section>
+				<h2>Work Experience</h2>
+				<div class="section-content">
+					<ul>
+						<!-- Bang & Olufsen -->
+						<li>
+							<strong>Bang &amp; Olufsen A/S</strong> | Kongens Lyngby, Copenhagen | Oct 2022 - Ongoing
+							<ul class="roles">
+								<li>
+									<input id="toggle-senior" class="toggle-input" type="checkbox">
+									<label for="toggle-senior">Senior Embedded Software Developer | Dec 2024 - Ongoing</label>
+									<div class="expand">
+										<p>Enhancing Production Processes and Firmware Development for Market-Ready Products</p>
+										<ul class="notable-work-points">
+											<li>Supporting production lines with production testing (PCBA and application).</li>
+											<li>Creating tools, processes, and documentation to improve production efficiency.</li>
+											<li>Developing Zephyr drivers and utilities.</li>
+											<li>Handling critical market issues on Bluetooth/BLE on BlueZ and CSR firmware.</li>
+										</ul>
+									</div>
+								</li>
+								<li>
+									<input id="toggle-embedded" class="toggle-input" type="checkbox">
+									<label for="toggle-embedded">Embedded Software Developer | Oct 2022 - Nov 2024</label>
+									<div class="expand">
+										<p>Innovations in Bluetooth Technology and Development Process Optimization</p>
+										<ul class="notable-work-points">
+											<li>Extensive experience with Bluetooth and BLE (Bluetooth Low Energy).</li>
+											<li>Development of a production-ready BLE protocol using Protobuf, GATT services, and D-Bus for device control.</li>
+											<li>Development of low-level drivers for Zephyr OS.</li>
+											<li>Creation of a standalone D-Bus service enabling remote SSH control and system recovery.</li>
+											<li>Development of CMake and shell scripts to enhance development efficiency and productivity.</li>
+											<li>Responsible for supporting the production line to ensure product quality and reliability.</li>
+										</ul>
+									</div>
+								</li>
+							</ul>
+						</li>
 
-					<!-- Aarno Labs -->
-					<li>
-						<span class="company-line"><strong>Aarno Labs LLC</strong> | Boston, Massachusetts | Feb 2021 - Apr 2022</span>
-						<ul class="roles">
-							<li>
-								<input id="toggle-aarno" class="toggle-input" type="checkbox">
-								<label for="toggle-aarno">Freelance Software Engineer</label>
-								<div class="expand">
-									<p>Innovations in Secure Computing and Automated System Enhancements</p>
-									<ul class="notable-work-points">
-										<li>Developed sandbox applications embedded in the runtime of high-level languages (Javascript).</li>
-										<li>Provided a secure subset of instructions by utilizing TEEs.</li>
-										<li>Designed offloading techniques for low-end IoT devices.</li>
-										<li>Developed automation scripts for PaSh's CI/CD infrastructure.</li>
-										<li>Developed and implemented benchmark and pipeline scripts for high-speed shell processing.</li>
-									</ul>
-								</div>
-							</li>
-						</ul>
-					</li>
+						<!-- Aarno Labs -->
+						<li>
+							<strong>Aarno Labs LLC</strong> | Boston, Massachusetts | Feb 2021 - Apr 2022
+							<ul class="roles">
+								<li>
+									<input id="toggle-aarno" class="toggle-input" type="checkbox">
+									<label for="toggle-aarno">Freelance Software Engineer</label>
+									<div class="expand">
+										<p>Innovations in Secure Computing and Automated System Enhancements</p>
+										<ul class="notable-work-points">
+											<li>Developed sandbox applications embedded in the runtime of high-level languages (JavaScript).</li>
+											<li>Provided a secure subset of instructions by utilizing TEEs.</li>
+											<li>Designed offloading techniques for low-end IoT devices.</li>
+											<li>Developed automation scripts for PaSh's CI/CD infrastructure.</li>
+											<li>Developed and implemented benchmark and pipeline scripts for high-speed shell processing.</li>
+										</ul>
+									</div>
+								</li>
+							</ul>
+						</li>
 
-					<!-- DiSCS Laboratory -->
-					<li>
-						<span class="company-line"><strong>DiSCS Laboratory</strong> | Heraklion, Crete | Nov 2016 - Feb 2021</span>
-						<ul class="roles">
-							<li>
-								<input id="toggle-postgrad" class="toggle-input" type="checkbox">
-								<label for="toggle-postgrad">Postgrad Research Assistant | Feb 2019 - Feb 2021</label>
-								<div class="expand">
-									<p>Developed sandboxed applications on high-level languages atop TEEs.</p>
-									<ul class="notable-work-points">
-										<li>Enhanced high-level language runtimes (Lua) with TEE capabilities.</li>
-										<li>Introduced memory and type-safe operations atop TEE applications.</li>
-										<li>Offered high-level bindings to the underlying native API calls.</li>
-										<li>Solved challenges imposed by TEEs such as code signing, application re-compilation, manual re-partition, and dynamic module loading.</li>
-									</ul>
-								</div>
-							</li>
-							<li>
-								<input id="toggle-undergrad" class="toggle-input" type="checkbox">
-								<label for="toggle-undergrad">Undergrad Research Fellow | Nov 2016 - Feb 2019</label>
-								<div class="expand">
-									<p>Developed sandboxed applications on Android x86 using Intel SGX.</p>
-									<ul class="notable-work-points">
-										<li>Ported Intel SGX framework to the x86 port of Android.</li>
-										<li>Enhanced Android Keystore and Secure Device Pairing with SGX capabilities.</li>
-										<li>Offered an embeddable API to use Intel SGX for their programs.</li>
-										<li>Developed a fully working cross-compiler toolchain compliant with Android and Intel SGX.</li>
-									</ul>
-								</div>
-							</li>
-						</ul>
-					</li>
-				</ul>
-			</div>
-		</section>
+						<!-- DiSCS Laboratory -->
+						<li>
+							<strong>DiSCS Laboratory</strong> | Heraklion, Crete | Nov 2016 - Feb 2021
+							<ul class="roles">
+								<li>
+									<input id="toggle-postgrad" class="toggle-input" type="checkbox">
+									<label for="toggle-postgrad">Postgrad Research Assistant | Feb 2019 - Feb 2021</label>
+									<div class="expand">
+										<p>Developed sandboxed applications on high-level languages atop TEEs.</p>
+										<ul class="notable-work-points">
+											<li>Enhanced high-level language runtimes (Lua) with TEE capabilities.</li>
+											<li>Introduced memory and type-safe operations atop TEE applications.</li>
+											<li>Offered high-level bindings to the underlying native API calls.</li>
+											<li>Solved challenges imposed by TEEs such as code signing, application re-compilation, manual re-partition, and dynamic module loading.</li>
+										</ul>
+									</div>
+								</li>
+								<li>
+									<input id="toggle-undergrad" class="toggle-input" type="checkbox">
+									<label for="toggle-undergrad">Undergrad Research Fellow | Nov 2016 - Feb 2019</label>
+									<div class="expand">
+										<p>Developed sandboxed applications on Android x86 using Intel SGX.</p>
+										<ul class="notable-work-points">
+											<li>Ported Intel SGX framework to the x86 port of Android.</li>
+											<li>Enhanced Android Keystore and Secure Device Pairing with SGX capabilities.</li>
+											<li>Offered an embeddable API to use Intel SGX for their programs.</li>
+											<li>Developed a fully working cross-compiler toolchain compliant with Android and Intel SGX.</li>
+										</ul>
+									</div>
+								</li>
+							</ul>
+						</li>
+					</ul>
+				</div>
+			</section>
 
-		<section>
-			<h2>Skills</h2>
-			<div class="section-content">
-				<ul>
-					<li><b>Programming Languages: </b>C, C++, Lua, JavaScript, Python</li>
-					<li><b>Tools: </b>Git, Docker, Github Actions, Protobuf, Yocto, D-bus, Wireshark, Shell Scripting, Love2D</li>
-					<li><b>Systems: </b>Linux, Zephyr OS, Embedded Devices, Android AOSP</li>
-					<li><b>Other: </b>Bluetooth, Intel SGX, Arm TrustZone</li>
-				</ul>
-			</div>
-		</section>
+			<section>
+				<h2>Skills</h2>
+				<div class="section-content">
+					<ul>
+						<li><strong>Programming Languages:</strong> C, C++, Lua, JavaScript, Python</li>
+						<li><strong>Tools:</strong> Git, Docker, GitHub Actions, Protobuf, Yocto, D-Bus, Wireshark, Shell Scripting, Love2D</li>
+						<li><strong>Systems:</strong> Linux, Zephyr OS, Embedded Devices, Android AOSP</li>
+						<li><strong>Other:</strong> Bluetooth, Intel SGX, Arm TrustZone</li>
+					</ul>
+				</div>
+			</section>
+		</main>
 	</body>
 </html>

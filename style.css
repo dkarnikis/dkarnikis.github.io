@@ -112,14 +112,6 @@ section > h2 {
     list-style: none;
 }
 
-.section-content > ul > li {
-    list-style: none;
-}
-
-.company-line {
-    display: inline;
-}
-
 /* role toggles */
 .roles {
     list-style: none;
@@ -130,7 +122,6 @@ section > h2 {
 }
 
 .roles > li {
-    list-style: none;
     min-width: 0;
 }
 
@@ -148,7 +139,7 @@ section > h2 {
     white-space: nowrap;
 }
 
-label {
+.roles label {
     display: inline-block;
     text-align: left;
     cursor: pointer;
@@ -158,11 +149,11 @@ label {
     overflow-wrap: break-word;
 }
 
-label:hover {
+.roles label:hover {
     color: #000;
 }
 
-label::before {
+.roles label::before {
     content: "";
     display: inline-block;
     width: 0;
@@ -210,19 +201,6 @@ label::before {
 .notable-work-points > li {
     list-style: disc;
     margin-left: 50px;
-}
-
-.publications-items {
-    display: flex;
-    flex-direction: column;
-    gap: 20px;
-    padding-bottom: 40px;
-}
-
-.publications-items > li {
-    display: flex;
-    flex-direction: column;
-    gap: 10px;
 }
 
 @media screen and (max-width: 700px) {
