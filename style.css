@@ -108,7 +108,7 @@ section > h2 {
 .section-content > ul {
     display: flex;
     flex-direction: column;
-    gap: 10px;
+    gap: 4px;
     list-style: none;
 }
 
@@ -117,18 +117,16 @@ section > h2 {
 }
 
 .company-line {
-    display: block;
-    margin-bottom: 4px;
+    display: inline;
 }
 
 /* role toggles */
 .roles {
     list-style: none;
     padding-left: 20px;
-    margin-top: 4px;
     display: flex;
     flex-direction: column;
-    gap: 6px;
+    gap: 4px;
 }
 
 .roles > li {
@@ -151,26 +149,22 @@ section > h2 {
 }
 
 label {
-    display: inline-flex;
-    align-items: flex-start;
-    gap: 0;
+    display: inline-block;
     text-align: left;
     cursor: pointer;
     border-radius: 7px;
-    padding: 2px 4px;
+    padding-left: 2px;
     max-width: 100%;
     overflow-wrap: break-word;
 }
 
 label:hover {
     color: #000;
-    background-color: #f3f3f3;
 }
 
 label::before {
     content: "";
     display: inline-block;
-    flex: 0 0 auto;
     width: 0;
     height: 0;
     border-top: 5px solid transparent;
@@ -178,12 +172,11 @@ label::before {
     border-left: 5px solid currentColor;
     vertical-align: middle;
     margin-right: 0.7rem;
-    margin-top: 0.45em;
     transition: transform 0.15s ease;
 }
 
 .toggle-input:checked + label::before {
-    transform: rotate(90deg) translateX(-2px);
+    transform: rotate(90deg) translateX(-3px);
 }
 
 .toggle-input:focus-visible + label {
@@ -194,15 +187,15 @@ label::before {
 .expand {
     max-height: 0;
     overflow: hidden;
-    padding: 0 10px;
+    padding: 0 5px;
     border-radius: 7px;
-    background-color: #e8e8e8;
-    margin-top: 4px;
+    background-color: #e0e0e0;
 }
 
 .toggle-input:checked + label + .expand {
-    max-height: 2000px;
-    padding: 10px 12px;
+    max-height: 100%;
+    padding: 0 5px;
+    color: #000;
 }
 
 .expand p {
@@ -210,15 +203,14 @@ label::before {
 }
 
 .notable-work-points {
-    padding-bottom: 4px;
+    padding-bottom: 10px;
     display: flex;
     flex-direction: column;
-    gap: 4px;
-    padding-left: 20px;
 }
 
 .notable-work-points > li {
     list-style: disc;
+    margin-left: 50px;
 }
 
 .publications-items {
@@ -240,7 +232,7 @@ label::before {
     }
 
     nav {
-        position: static;
+        flex-wrap: wrap;
         justify-content: center;
         padding: 10px 0;
     }
@@ -248,7 +240,7 @@ label::before {
     nav > ul {
         width: 100%;
         justify-content: center;
-        gap: 6px 14px;
+        gap: 6px 18px;
     }
 
     nav > ul > li > a {
@@ -270,30 +262,7 @@ label::before {
         padding-left: 10px;
     }
 
-    .notable-work-points {
-        padding-left: 18px;
-    }
-
-    label {
-        display: flex;
-        width: 100%;
-    }
-}
-
-@media screen and (max-width: 420px) {
-    nav > ul {
-        display: grid;
-        grid-template-columns: repeat(2, minmax(0, 1fr));
-        gap: 4px 10px;
-        align-items: start;
-    }
-
-    nav > ul > li > a {
-        justify-content: flex-start;
-        padding: 8px 4px;
-    }
-
-    .roles {
-        padding-left: 4px;
+    .notable-work-points > li {
+        margin-left: 24px;
     }
 }
