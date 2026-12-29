@@ -189,7 +189,6 @@ label::before {
     overflow: hidden;
     padding: 0 5px;
     border-radius: 7px;
-    background-color: #e0e0e0;
 }
 
 .toggle-input:checked + label + .expand {
